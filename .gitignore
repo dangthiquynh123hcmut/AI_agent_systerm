@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets (giữ .env.example)
+.env
+.env.*
+!.env.example
+
+# Dữ liệu local (S3 giả lập, file test)
+data/
+*.pdf
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
